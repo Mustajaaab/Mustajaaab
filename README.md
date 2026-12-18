@@ -63,8 +63,8 @@
 <a target="_blank" href="https://www.postgresql.org/">
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="42" height="42" />
 </a>
-<a target="_blank" href="https://aws.amazon.com/">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="42" height="42" />
+<a target="_blank" href="https://aws.amazon.com/" style="display: inline-block;">
+  <img src="https://cdn.simpleicons.org/amazonaws/232F3E" alt="aws" width="42" height="42" />
 </a>
 <a target="_blank" href="https://www.docker.com/">
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="42" height="42" />
