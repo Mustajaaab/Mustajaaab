@@ -1,101 +1,72 @@
+<h1 align="center">Hi 👋, I'm Mustajab Ullah</h1>
 
-<h1>Hi 👋, I'm Mustajab Ullah</h1>
+<h3 align="center">
+  DevOps Engineer | Full-Stack Developer
+</h3>
 
-<p>A passionate frontend developer from Gilgit, Pakistan</p>
-
-<h2>🚀 Languages and Tools I Use</h2>
-
-<p>
-<a target="_blank" href="https://www.php.net/">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="42" height="42" />
-</a>
-<a target="_blank" href="https://www.python.org/">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="42" height="42" />
-</a>
-<a target="_blank" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="42" height="42" />
-</a>
-<a target="_blank" href="https://www.typescriptlang.org/">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="42" height="42" />
-</a>
-<a target="_blank" href="https://vuejs.org/">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="42" height="42" />
-</a>
-<a target="_blank" href="https://react.dev/">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="42" height="42" />
-</a>
-<a target="_blank" href="https://tailwindcss.com/">
-<img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="42" height="42" />
-</a>
-<a target="_blank" href="https://www.w3.org/Style/CSS/">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="42" height="42" />
-</a>
-<a target="_blank" href="https://html.spec.whatwg.org/">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="42" height="42" />
-</a>
-<a target="_blank" href="https://getbootstrap.com/">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="42" height="42" />
-</a>
-<a target="_blank" href="https://redux.js.org/">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="42" height="42" />
-</a>
-<a target="_blank" href="https://nodejs.org/">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="42" height="42" />
-</a>
-<a target="_blank" href="https://nginx.org/">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="42" height="42" />
-</a>
-<a target="_blank" href="https://expressjs.com/">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="42" height="42" />
-</a>
-<a target="_blank" href="https://graphql.org/">
-<img src="https://www.vectorlogo.zone/logos/graphql/graphql-icon.svg" alt="graphql" width="42" height="42" />
-</a>
-<a target="_blank" href="https://reactnative.dev/">
-<img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="42" height="42" />
-</a>
-<a target="_blank" href="https://www.mongodb.com/">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="42" height="42" />
-</a>
-<a target="_blank" href="https://www.mysql.com/">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="42" height="42" />
-</a>
-<a target="_blank" href="https://www.postgresql.org/">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="42" height="42" />
-</a>
-<a target="_blank" href="https://aws.amazon.com/" style="display: inline-block;">
-  <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="aws" width="42" height="42" />
-</a>
-<a target="_blank" href="https://www.docker.com/">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="42" height="42" />
-</a>
-<a target="_blank" href="https://www.gnu.org/software/bash/">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" alt="bash" width="42" height="42" />
-</a>
-<a target="_blank" href="https://www.linux.org/">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="42" height="42" />
-</a>
-<a target="_blank" href="https://git-scm.com/">
-<img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="42" height="42" />
-</a>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=DevOps+Engineer;Full-Stack+Developer;Building+Scalable+Web+Applications;Automating+Infrastructure+%26+Deployments" alt="Typing SVG" />
 </p>
 
-<h2>⚡️ Where to Find Me</h2>
+---
 
-<p>
-<a target="_blank" href="https://x.com/Mustajaaab" style="display: inline-block;">
-<img src="https://img.shields.io/badge/twitter-x?style=for-the-badge&logo=x&logoColor=white&color=%230f1419" alt="twitter" />
-</a>
-<a target="_blank" href="https://www.linkedin.com/in/mustajab-ullah" style="display: inline-block;">
-<img src="https://img.shields.io/badge/linkedin-logo?style=for-the-badge&logo=linkedin&logoColor=white&color=%230a77b6" alt="linkedin" />
-</a>
-<a target="_blank" href="https://www.facebook.com/mustajabullah.nabi" style="display: inline-block;">
-<img src="https://img.shields.io/badge/facebook-logo?style=for-the-badge&logo=facebook&logoColor=white&color=%230866ff" alt="facebook" />
-</a>
-<a target="_blank" href="https://www.instagram.com/j4abo._.69/" style="display: inline-block;">
-<img src="https://img.shields.io/badge/instagram-logo?style=for-the-badge&logo=instagram&logoColor=white&color=%23F35369" alt="instagram" />
-</a>
-<a target="_blank" href="https://medium.com/@Jaabo._.69" style="display: inline-block;">
-<img src="https://img.shields.io/badge/medium-logo?style=for-the-badge&logo=medium&logoColor=white&color=black" alt="medium" />
-</a>
+<h2 align="center">⚙️ DevOps Technologies</h2>
+
+<p align="center">
+  <a href="https://aws.amazon.com/"><img src="https://skillicons.dev/icons?i=aws" width="45" /></a>
+  <a href="https://www.docker.com/"><img src="https://skillicons.dev/icons?i=docker" width="45" /></a>
+  <a href="https://kubernetes.io/"><img src="https://skillicons.dev/icons?i=kubernetes" width="45" /></a>
+  <a href="https://www.jenkins.io/"><img src="https://skillicons.dev/icons?i=jenkins" width="45" /></a>
+  <a href="https://github.com/features/actions"><img src="https://skillicons.dev/icons?i=githubactions" width="45" /></a>
+  <a href="https://www.nginx.com/"><img src="https://skillicons.dev/icons?i=nginx" width="45" /></a>
+  <a href="https://www.linux.org/"><img src="https://skillicons.dev/icons?i=linux" width="45" /></a>
+  <a href="https://www.gnu.org/software/bash/"><img src="https://skillicons.dev/icons?i=bash" width="45" /></a>
+  <a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git" width="45" /></a>
+  <a href="https://www.terraform.io/"><img src="https://skillicons.dev/icons?i=terraform" width="45" /></a>
 </p>
+
+<h2 align="center">💻 Full-Stack Development Technologies</h2>
+
+<p align="center">
+  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://skillicons.dev/icons?i=html" width="45" /></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://skillicons.dev/icons?i=css" width="45" /></a>
+  <a href="https://www.javascript.com/"><img src="https://skillicons.dev/icons?i=js" width="45" /></a>
+  <a href="https://www.typescriptlang.org/"><img src="https://skillicons.dev/icons?i=ts" width="45" /></a>
+  <a href="https://react.dev/"><img src="https://skillicons.dev/icons?i=react" width="45" /></a>
+  <a href="https://nextjs.org/"><img src="https://skillicons.dev/icons?i=nextjs" width="45" /></a>
+  <a href="https://tailwindcss.com/"><img src="https://skillicons.dev/icons?i=tailwind" width="45" /></a>
+  <a href="https://nodejs.org/"><img src="https://skillicons.dev/icons?i=nodejs" width="45" /></a>
+  <a href="https://expressjs.com/"><img src="https://skillicons.dev/icons?i=express" width="45" /></a>
+  <a href="https://www.mongodb.com/"><img src="https://skillicons.dev/icons?i=mongodb" width="45" /></a>
+  <a href="https://www.mysql.com/"><img src="https://skillicons.dev/icons?i=mysql" width="45" /></a>
+  <a href="https://www.postgresql.org/"><img src="https://skillicons.dev/icons?i=postgres" width="45" /></a>
+  <a href="https://graphql.org/"><img src="https://skillicons.dev/icons?i=graphql" width="45" /></a>
+  <a href="https://www.python.org/"><img src="https://skillicons.dev/icons?i=python" width="45" /></a>
+  <a href="https://www.php.net/"><img src="https://skillicons.dev/icons?i=php" width="45" /></a>
+  <a href="https://vuejs.org/"><img src="https://skillicons.dev/icons?i=vue" width="45" /></a>
+  <a href="https://redux.js.org/"><img src="https://skillicons.dev/icons?i=redux" width="45" /></a>
+  <a href="https://getbootstrap.com/"><img src="https://skillicons.dev/icons?i=bootstrap" width="45" /></a>
+</p>
+
+---
+
+<h2 align="center">🌐 Connect With Me</h2>
+
+<p align="center">
+  <a href="https://x.com/Mustajaaab">
+    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/mustajab-ullah">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://www.facebook.com/mustajabullah.nabi">
+    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" />
+  </a>
+  <a href="https://www.instagram.com/j4abo._.69/">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
+  <a href="https://medium.com/@Jaabo._.69">
+    <img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" />
+  </a>
+</p>
+```
