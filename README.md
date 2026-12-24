@@ -68,5 +68,8 @@
   <a href="https://medium.com/@Jaabo._.69">
     <img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" />
   </a>
+  <a href="https://www.upwork.com/freelancers/~0142e85df459a56c6c" target="_blank">
+  <img src="https://img.shields.io/badge/Upwork-6FDA44?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork" />
+  </a>
 </p>
 ```
